@@ -1,11 +1,15 @@
 # Distributed Web Crawler — UAS KPT (v3)
 
 Luaran **Tema 08, Kelas CD**, mata kuliah **Komputasi Paralel dan Sistem Terdistribusi**.
-Program Studi Informatika, Universitas Siliwangi, Tahun Akademik **2026/2027**.
-Dosen: **Rohmat Gunawan**.
+Program Studi Informatika, Fakultas Teknik, Universitas Siliwangi,
+Tahun Akademik **2026/2027**.
+Dosen Pengampu: **Ir. Rohmat Gunawan, S.T., M.T., MCE.**
+
+Kelompok terdiri dari tiga anggota, diurutkan berdasarkan NPM:
 
 | Anggota | NPM |
 |---|---|
+| Alif Tsabitul'Azmi Juanda | 247006111078 |
 | Gema Rais Akbar Pratama | 247006111107 |
 | Galang Maulid Nugraha | 247006111109 |
 
