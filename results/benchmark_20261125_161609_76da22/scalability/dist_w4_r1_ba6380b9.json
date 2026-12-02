@@ -1,0 +1,179 @@
+{
+  "session_id": "2453be6b7ff4411cb3fddef94ec7e76f",
+  "status": "completed",
+  "success": true,
+  "abort_reason": null,
+  "pages_pending": 0,
+  "workers_registered": 4,
+  "mode": "dynamic",
+  "workers": 4,
+  "total_time_s": 3.52,
+  "pages_ok": 300,
+  "pages_failed": 0,
+  "throughput_pps": 85.223,
+  "retries": 0,
+  "requeued_tasks": 0,
+  "task_timeouts": 0,
+  "imbalance_max_over_mean": 1.04,
+  "cv_urls": 0.037,
+  "busy_max_over_mean": 1.019,
+  "cpu_avg_cluster": 6.7,
+  "mem_avg_cluster": 44.5,
+  "fault_events": [],
+  "per_worker": [
+    {
+      "name": "DESKTOP-J17#2",
+      "cores": 2,
+      "urls": 77,
+      "tasks": 9,
+      "busy_s": 3.232,
+      "util": 0.918,
+      "alive_at_end": true,
+      "cpu_avg": 5.1,
+      "mem_avg": 42.4,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 77
+    },
+    {
+      "name": "DESKTOP-J14#0",
+      "cores": 2,
+      "urls": 71,
+      "tasks": 9,
+      "busy_s": 3.114,
+      "util": 0.885,
+      "alive_at_end": true,
+      "cpu_avg": 0.4,
+      "mem_avg": 37.0,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 71
+    },
+    {
+      "name": "DESKTOP-J15#1",
+      "cores": 2,
+      "urls": 74,
+      "tasks": 8,
+      "busy_s": 3.179,
+      "util": 0.903,
+      "alive_at_end": true,
+      "cpu_avg": 4.3,
+      "mem_avg": 48.4,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 74
+    },
+    {
+      "name": "DESKTOP-J2#3",
+      "cores": 2,
+      "urls": 78,
+      "tasks": 10,
+      "busy_s": 3.255,
+      "util": 0.925,
+      "alive_at_end": true,
+      "cpu_avg": 17.0,
+      "mem_avg": 50.1,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 78
+    }
+  ],
+  "timeline": [
+    [
+      0.1,
+      1,
+      0
+    ],
+    [
+      1.1,
+      49,
+      0
+    ],
+    [
+      2.1,
+      132,
+      0
+    ],
+    [
+      3.1,
+      261,
+      0
+    ]
+  ],
+  "config": {
+    "seed": [
+      "http://10.71.201.240:8000/page/0"
+    ],
+    "domains": [
+      "10.71.201.240"
+    ],
+    "expected_workers": 4,
+    "mode": "dynamic",
+    "batch": 8,
+    "min_batch": 2,
+    "max_batch": 64,
+    "target_s": 2.0,
+    "max_pages": 300,
+    "max_depth": 300,
+    "hb_timeout": 5.0,
+    "lease": 60.0,
+    "startup_timeout": 30.0,
+    "max_retries": 3,
+    "host": "10.71.201.240",
+    "port": 9000,
+    "out": "",
+    "managed": true,
+    "first_slot": null
+  },
+  "setup_time_s": 0.3754,
+  "total_processes": 8,
+  "simulation": {
+    "slowdown": 1,
+    "fault": null,
+    "fault_after": 0,
+    "fault_worker_ids": []
+  },
+  "standby_restored": true,
+  "version": "3.0",
+  "scenario": "dist_w4",
+  "repeat": 1,
+  "run_id": "ba6380b9808f46efb04ef799e80acecf",
+  "timestamp": "2026-11-25T16:32:52.906789+07:00",
+  "environment": "unverified",
+  "workload": {
+    "pages": 300,
+    "delay": 0.05,
+    "words": 1500,
+    "max_depth": 300,
+    "cpu_work": 1,
+    "seed": "http://10.71.201.240:8000/page/0"
+  },
+  "participants": [
+    {
+      "id": "ab5b8241cef0477f9ca349aad6657c22",
+      "hostname": "DESKTOP-J14",
+      "ip": "10.71.201.130",
+      "procs": 2
+    },
+    {
+      "id": "30615c3fd8404d7ab1bdf13193ad2b09",
+      "hostname": "DESKTOP-J15",
+      "ip": "10.71.201.221",
+      "procs": 2
+    },
+    {
+      "id": "d829c14bcd1b43d68e4efcaef0bab3f7",
+      "hostname": "DESKTOP-J17",
+      "ip": "10.71.201.140",
+      "procs": 2
+    },
+    {
+      "id": "bec68ec1996d432c8b6df5bf9c928aba",
+      "hostname": "DESKTOP-J2",
+      "ip": "10.71.201.236",
+      "procs": 2
+    }
+  ],
+  "content_digest": "f857cc39276c0d65e4765ec258738320f7d0db54a0d2e6c8323d9024e9387bfc",
+  "workload_complete": true
+}

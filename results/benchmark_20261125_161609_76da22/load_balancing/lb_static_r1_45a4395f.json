@@ -1,0 +1,299 @@
+{
+  "session_id": "89ef2c2814374aa2a8bafaf6f221a504",
+  "status": "completed",
+  "success": true,
+  "abort_reason": null,
+  "pages_pending": 0,
+  "workers_registered": 9,
+  "mode": "static",
+  "workers": 9,
+  "total_time_s": 7.189,
+  "pages_ok": 300,
+  "pages_failed": 0,
+  "throughput_pps": 41.732,
+  "retries": 0,
+  "requeued_tasks": 0,
+  "task_timeouts": 0,
+  "imbalance_max_over_mean": 1.2,
+  "cv_urls": 0.112,
+  "busy_max_over_mean": 2.624,
+  "cpu_avg_cluster": 4.1,
+  "mem_avg_cluster": 44.1,
+  "fault_events": [],
+  "per_worker": [
+    {
+      "name": "DESKTOP-J4#7",
+      "cores": 2,
+      "urls": 36,
+      "tasks": 6,
+      "busy_s": 2.079,
+      "util": 0.289,
+      "alive_at_end": true,
+      "cpu_avg": 0.5,
+      "mem_avg": 41.2,
+      "cpu_samples": 14,
+      "memory_samples": 14,
+      "pages_ok": 36
+    },
+    {
+      "name": "DESKTOP-J28#5",
+      "cores": 2,
+      "urls": 32,
+      "tasks": 10,
+      "busy_s": 1.74,
+      "util": 0.242,
+      "alive_at_end": true,
+      "cpu_avg": 18.1,
+      "mem_avg": 48.8,
+      "cpu_samples": 14,
+      "memory_samples": 14,
+      "pages_ok": 32
+    },
+    {
+      "name": "DESKTOP-J15#1",
+      "cores": 2,
+      "urls": 32,
+      "tasks": 8,
+      "busy_s": 2.017,
+      "util": 0.281,
+      "alive_at_end": true,
+      "cpu_avg": 3.7,
+      "mem_avg": 48.7,
+      "cpu_samples": 14,
+      "memory_samples": 14,
+      "pages_ok": 32
+    },
+    {
+      "name": "DESKTOP-J14#0",
+      "cores": 2,
+      "urls": 33,
+      "tasks": 6,
+      "busy_s": 2.076,
+      "util": 0.289,
+      "alive_at_end": true,
+      "cpu_avg": 0.3,
+      "mem_avg": 36.9,
+      "cpu_samples": 14,
+      "memory_samples": 14,
+      "pages_ok": 33
+    },
+    {
+      "name": "DESKTOP-J17#2",
+      "cores": 2,
+      "urls": 28,
+      "tasks": 5,
+      "busy_s": 1.739,
+      "util": 0.242,
+      "alive_at_end": true,
+      "cpu_avg": 2.2,
+      "mem_avg": 42.3,
+      "cpu_samples": 14,
+      "memory_samples": 14,
+      "pages_ok": 28
+    },
+    {
+      "name": "DESKTOP-J26#4",
+      "cores": 2,
+      "urls": 37,
+      "tasks": 8,
+      "busy_s": 2.228,
+      "util": 0.31,
+      "alive_at_end": true,
+      "cpu_avg": 0.6,
+      "mem_avg": 41.9,
+      "cpu_samples": 14,
+      "memory_samples": 14,
+      "pages_ok": 37
+    },
+    {
+      "name": "DESKTOP-J7#8",
+      "cores": 2,
+      "urls": 34,
+      "tasks": 5,
+      "busy_s": 6.556,
+      "util": 0.912,
+      "alive_at_end": true,
+      "cpu_avg": 4.3,
+      "mem_avg": 40.8,
+      "cpu_samples": 14,
+      "memory_samples": 14,
+      "pages_ok": 34
+    },
+    {
+      "name": "DESKTOP-J29#6",
+      "cores": 2,
+      "urls": 28,
+      "tasks": 5,
+      "busy_s": 1.794,
+      "util": 0.25,
+      "alive_at_end": true,
+      "cpu_avg": 2.5,
+      "mem_avg": 49.6,
+      "cpu_samples": 14,
+      "memory_samples": 14,
+      "pages_ok": 28
+    },
+    {
+      "name": "DESKTOP-J2#3",
+      "cores": 2,
+      "urls": 40,
+      "tasks": 6,
+      "busy_s": 2.259,
+      "util": 0.314,
+      "alive_at_end": true,
+      "cpu_avg": 5.1,
+      "mem_avg": 46.4,
+      "cpu_samples": 14,
+      "memory_samples": 14,
+      "pages_ok": 40
+    }
+  ],
+  "timeline": [
+    [
+      0.1,
+      0,
+      0
+    ],
+    [
+      1.1,
+      46,
+      0
+    ],
+    [
+      2.1,
+      128,
+      0
+    ],
+    [
+      3.1,
+      276,
+      0
+    ],
+    [
+      4.1,
+      276,
+      0
+    ],
+    [
+      5.1,
+      284,
+      0
+    ],
+    [
+      6.1,
+      292,
+      0
+    ],
+    [
+      7.1,
+      292,
+      0
+    ]
+  ],
+  "config": {
+    "seed": [
+      "http://10.71.201.240:8000/page/0"
+    ],
+    "domains": [
+      "10.71.201.240"
+    ],
+    "expected_workers": 9,
+    "mode": "static",
+    "batch": 8,
+    "min_batch": 2,
+    "max_batch": 64,
+    "target_s": 2.0,
+    "max_pages": 300,
+    "max_depth": 300,
+    "hb_timeout": 5.0,
+    "lease": 60.0,
+    "startup_timeout": 30.0,
+    "max_retries": 3,
+    "host": "10.71.201.240",
+    "port": 9000,
+    "out": "",
+    "managed": true,
+    "first_slot": null
+  },
+  "setup_time_s": 0.4435,
+  "total_processes": 18,
+  "simulation": {
+    "slowdown": 4,
+    "fault": null,
+    "fault_after": 0,
+    "fault_worker_ids": []
+  },
+  "standby_restored": true,
+  "version": "3.0",
+  "scenario": "lb_static",
+  "repeat": 1,
+  "run_id": "45a4395ff2ff43bdb88f7c40f099dd03",
+  "timestamp": "2026-11-25T16:33:30.426904+07:00",
+  "environment": "unverified",
+  "workload": {
+    "pages": 300,
+    "delay": 0.05,
+    "words": 1500,
+    "max_depth": 300,
+    "cpu_work": 1,
+    "seed": "http://10.71.201.240:8000/page/0"
+  },
+  "participants": [
+    {
+      "id": "ab5b8241cef0477f9ca349aad6657c22",
+      "hostname": "DESKTOP-J14",
+      "ip": "10.71.201.130",
+      "procs": 2
+    },
+    {
+      "id": "30615c3fd8404d7ab1bdf13193ad2b09",
+      "hostname": "DESKTOP-J15",
+      "ip": "10.71.201.221",
+      "procs": 2
+    },
+    {
+      "id": "d829c14bcd1b43d68e4efcaef0bab3f7",
+      "hostname": "DESKTOP-J17",
+      "ip": "10.71.201.140",
+      "procs": 2
+    },
+    {
+      "id": "bec68ec1996d432c8b6df5bf9c928aba",
+      "hostname": "DESKTOP-J2",
+      "ip": "10.71.201.236",
+      "procs": 2
+    },
+    {
+      "id": "7f72c89b5f0543b98931c825292645bd",
+      "hostname": "DESKTOP-J26",
+      "ip": "10.71.201.241",
+      "procs": 2
+    },
+    {
+      "id": "a4f10d0535ef4c2dbbea45763810c2c0",
+      "hostname": "DESKTOP-J28",
+      "ip": "10.71.201.15",
+      "procs": 2
+    },
+    {
+      "id": "489eea626f744293a4ebd2f7952e7a80",
+      "hostname": "DESKTOP-J29",
+      "ip": "10.71.201.210",
+      "procs": 2
+    },
+    {
+      "id": "72c5d5f225874f939916504aca65c76c",
+      "hostname": "DESKTOP-J4",
+      "ip": "10.71.201.220",
+      "procs": 2
+    },
+    {
+      "id": "01a9c29050334741bac996ce0be35e47",
+      "hostname": "DESKTOP-J7",
+      "ip": "10.71.201.235",
+      "procs": 2
+    }
+  ],
+  "content_digest": "f857cc39276c0d65e4765ec258738320f7d0db54a0d2e6c8323d9024e9387bfc",
+  "workload_complete": true
+}

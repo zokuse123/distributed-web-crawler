@@ -1,0 +1,303 @@
+{
+  "session_id": "bfb10ffe6b8e472fba3718d1d0db341f",
+  "status": "completed",
+  "success": true,
+  "abort_reason": null,
+  "pages_pending": 0,
+  "workers_registered": 9,
+  "mode": "dynamic",
+  "workers": 9,
+  "total_time_s": 3.394,
+  "pages_ok": 300,
+  "pages_failed": 0,
+  "throughput_pps": 88.398,
+  "retries": 1,
+  "requeued_tasks": 1,
+  "task_timeouts": 0,
+  "imbalance_max_over_mean": 1.29,
+  "cv_urls": 0.367,
+  "busy_max_over_mean": 1.174,
+  "cpu_avg_cluster": 3.8,
+  "mem_avg_cluster": 43.9,
+  "fault_events": [
+    {
+      "worker": "DESKTOP-J14#0",
+      "reason": "koneksi/protokol 10.71.201.130: ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host",
+      "last_seen": 1210332.394864,
+      "t_detect": 1210332.4022492,
+      "detect_delay_s": 0.007,
+      "requeued_urls": 1,
+      "t_recovered": 1210332.5974226,
+      "recovery_s": 0.195,
+      "t_requeue": 1210332.4022695,
+      "detected_wall_time": 1795597440.255779,
+      "affected_tasks": 1,
+      "fault_observed": {
+        "kind": "crash",
+        "worker_wall_time": 1795597440.4104404,
+        "master_observed": 1210332.394869
+      },
+      "simulation_to_detection_s": 0.007,
+      "recovery_status": "recovered",
+      "pending_urls": []
+    }
+  ],
+  "per_worker": [
+    {
+      "name": "DESKTOP-J28#5",
+      "cores": 2,
+      "urls": 43,
+      "tasks": 9,
+      "busy_s": 2.69,
+      "util": 0.793,
+      "alive_at_end": true,
+      "cpu_avg": 7.7,
+      "mem_avg": 48.5,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 43
+    },
+    {
+      "name": "DESKTOP-J4#7",
+      "cores": 2,
+      "urls": 36,
+      "tasks": 7,
+      "busy_s": 2.59,
+      "util": 0.763,
+      "alive_at_end": true,
+      "cpu_avg": 1.1,
+      "mem_avg": 41.2,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 36
+    },
+    {
+      "name": "DESKTOP-J29#6",
+      "cores": 2,
+      "urls": 31,
+      "tasks": 8,
+      "busy_s": 2.551,
+      "util": 0.752,
+      "alive_at_end": true,
+      "cpu_avg": 3.5,
+      "mem_avg": 49.3,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 31
+    },
+    {
+      "name": "DESKTOP-J2#3",
+      "cores": 2,
+      "urls": 41,
+      "tasks": 8,
+      "busy_s": 2.649,
+      "util": 0.781,
+      "alive_at_end": true,
+      "cpu_avg": 3.9,
+      "mem_avg": 38.5,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 41
+    },
+    {
+      "name": "DESKTOP-J17#2",
+      "cores": 2,
+      "urls": 38,
+      "tasks": 8,
+      "busy_s": 2.661,
+      "util": 0.784,
+      "alive_at_end": true,
+      "cpu_avg": 4.2,
+      "mem_avg": 42.7,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 38
+    },
+    {
+      "name": "DESKTOP-J15#1",
+      "cores": 2,
+      "urls": 35,
+      "tasks": 8,
+      "busy_s": 2.646,
+      "util": 0.78,
+      "alive_at_end": true,
+      "cpu_avg": 4.3,
+      "mem_avg": 48.0,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 35
+    },
+    {
+      "name": "DESKTOP-J26#4",
+      "cores": 2,
+      "urls": 39,
+      "tasks": 7,
+      "busy_s": 2.505,
+      "util": 0.738,
+      "alive_at_end": true,
+      "cpu_avg": 1.0,
+      "mem_avg": 41.3,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 39
+    },
+    {
+      "name": "DESKTOP-J7#8",
+      "cores": 2,
+      "urls": 37,
+      "tasks": 8,
+      "busy_s": 2.743,
+      "util": 0.808,
+      "alive_at_end": true,
+      "cpu_avg": 4.6,
+      "mem_avg": 41.4,
+      "cpu_samples": 7,
+      "memory_samples": 7,
+      "pages_ok": 37
+    },
+    {
+      "name": "DESKTOP-J14#0",
+      "cores": 2,
+      "urls": 0,
+      "tasks": 0,
+      "busy_s": 0.0,
+      "util": 0.0,
+      "alive_at_end": false,
+      "cpu_avg": null,
+      "mem_avg": null,
+      "cpu_samples": 0,
+      "memory_samples": 0,
+      "pages_ok": 0
+    }
+  ],
+  "timeline": [
+    [
+      0.2,
+      0,
+      0
+    ],
+    [
+      1.2,
+      48,
+      0
+    ],
+    [
+      2.2,
+      155,
+      0
+    ],
+    [
+      3.2,
+      283,
+      0
+    ]
+  ],
+  "config": {
+    "seed": [
+      "http://10.71.201.240:8000/page/0"
+    ],
+    "domains": [
+      "10.71.201.240"
+    ],
+    "expected_workers": 9,
+    "mode": "dynamic",
+    "batch": 8,
+    "min_batch": 2,
+    "max_batch": 64,
+    "target_s": 2.0,
+    "max_pages": 300,
+    "max_depth": 300,
+    "hb_timeout": 5.0,
+    "lease": 60.0,
+    "startup_timeout": 30.0,
+    "max_retries": 3,
+    "host": "10.71.201.240",
+    "port": 9000,
+    "out": "",
+    "managed": true,
+    "first_slot": 0
+  },
+  "setup_time_s": 0.5612,
+  "total_processes": 18,
+  "simulation": {
+    "slowdown": 1,
+    "fault": "crash",
+    "fault_after": 0,
+    "fault_worker_ids": [
+      "2e867f6f415347878d9d84a7a8e36695"
+    ]
+  },
+  "standby_restored": true,
+  "version": "3.0",
+  "scenario": "fault_crash",
+  "repeat": 1,
+  "run_id": "b9cc2e596fca44709fa53c8731e07903",
+  "timestamp": "2026-11-25T16:04:04.041573+07:00",
+  "environment": "unverified",
+  "workload": {
+    "pages": 300,
+    "delay": 0.05,
+    "words": 1500,
+    "max_depth": 300,
+    "cpu_work": 1,
+    "seed": "http://10.71.201.240:8000/page/0"
+  },
+  "participants": [
+    {
+      "id": "2e867f6f415347878d9d84a7a8e36695",
+      "hostname": "DESKTOP-J14",
+      "ip": "10.71.201.130",
+      "procs": 2
+    },
+    {
+      "id": "3a16861217d045b4a53af39ae6270e85",
+      "hostname": "DESKTOP-J15",
+      "ip": "10.71.201.221",
+      "procs": 2
+    },
+    {
+      "id": "62c61a99fa12406db804ab9541576473",
+      "hostname": "DESKTOP-J17",
+      "ip": "10.71.201.140",
+      "procs": 2
+    },
+    {
+      "id": "c8c10f3b913049f0aa01e6949373c367",
+      "hostname": "DESKTOP-J2",
+      "ip": "10.71.201.236",
+      "procs": 2
+    },
+    {
+      "id": "4a9b84f436ea4ddb83e34d876629102b",
+      "hostname": "DESKTOP-J26",
+      "ip": "10.71.201.241",
+      "procs": 2
+    },
+    {
+      "id": "61b8bb161714495bb6006be2f1ed6071",
+      "hostname": "DESKTOP-J28",
+      "ip": "10.71.201.15",
+      "procs": 2
+    },
+    {
+      "id": "0810ed752ff946ffa8638abcdb5285c7",
+      "hostname": "DESKTOP-J29",
+      "ip": "10.71.201.210",
+      "procs": 2
+    },
+    {
+      "id": "778f86f02f0343ba81521d9055747652",
+      "hostname": "DESKTOP-J4",
+      "ip": "10.71.201.220",
+      "procs": 2
+    },
+    {
+      "id": "738e2e69cba94d2895dbc7210e4364e6",
+      "hostname": "DESKTOP-J7",
+      "ip": "10.71.201.235",
+      "procs": 2
+    }
+  ],
+  "content_digest": "f857cc39276c0d65e4765ec258738320f7d0db54a0d2e6c8323d9024e9387bfc",
+  "workload_complete": true
+}

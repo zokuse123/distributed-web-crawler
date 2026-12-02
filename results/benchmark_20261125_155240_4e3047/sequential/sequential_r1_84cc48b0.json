@@ -1,0 +1,47 @@
+{
+  "mode": "sequential",
+  "procs": 1,
+  "total_time_s": 18.903,
+  "pages_ok": 300,
+  "pages_failed": 0,
+  "throughput_pps": 15.87,
+  "status": "completed",
+  "success": true,
+  "config": {
+    "seed": [
+      "http://10.71.201.240:8000/page/0"
+    ],
+    "domains": [
+      "10.71.201.240"
+    ],
+    "procs": 1,
+    "max_depth": 300,
+    "max_pages": 300,
+    "cpu_work": 1,
+    "slowdown": 1.0,
+    "out": "",
+    "return_pages": true
+  },
+  "setup_time_s": 0.0,
+  "cpu_avg_cluster": 3.1144444444444446,
+  "mem_avg_cluster": 61.946666666666665,
+  "content_digest": "f857cc39276c0d65e4765ec258738320f7d0db54a0d2e6c8323d9024e9387bfc",
+  "workers": 0,
+  "total_processes": 1,
+  "version": "3.0",
+  "scenario": "sequential",
+  "repeat": 1,
+  "run_id": "84cc48b05f99477da9c2e340c1f395db",
+  "timestamp": "2026-11-25T16:02:55.035379+07:00",
+  "environment": "unverified",
+  "workload": {
+    "pages": 300,
+    "delay": 0.05,
+    "words": 1500,
+    "max_depth": 300,
+    "cpu_work": 1,
+    "seed": "http://10.71.201.240:8000/page/0"
+  },
+  "participants": [],
+  "workload_complete": true
+}

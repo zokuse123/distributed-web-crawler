@@ -1,0 +1,2 @@
+# Alias kompatibilitas instalasi analisis versi sebelumnya.
+-r requirements.txt

@@ -1,0 +1,3 @@
+# Dependensi Master interaktif dan analisis; diuji dengan psutil 7.2.2 / matplotlib 3.10.9.
+psutil>=5.9
+matplotlib>=3.8

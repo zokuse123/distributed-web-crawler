@@ -1,0 +1,40 @@
+# Lingkungan lokal, cache, dan file sementara
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.tmp
+*.temp
+*.bak
+*.log
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+# Kredensial dan konfigurasi lokal
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+# Arsip dan artefak yang tidak dipublikasikan
+archive/
+rollback/
+validation/
+results_local/
+BAHAN_LAPORAN_AKHIR/
+report_assets/
+docs/cleanup_*/
+# Hanya dua sesi pengujian fisik final
+results/*
+!results/benchmark_20261125_155240_4e3047/
+!results/benchmark_20261125_161609_76da22/
+# Hanya distribusi aktif yang telah diperiksa
+packages/*
+!packages/worker_windows_final_v3.zip
+!packages/worker_android_termux_v3.zip
